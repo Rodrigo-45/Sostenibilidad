@@ -1,0 +1,2 @@
+Hola, este archivo es un txt.
+Y ha sido cambiado una vez.
